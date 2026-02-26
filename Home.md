@@ -16,7 +16,7 @@
 | 📚 | `:books:` | ドキュメント |
 | 🎨 | `:art:` | デザインUI/UX |
 | 🐎 | `:horse:` | パフォーマンス |
-| 🚨 | `:rotating_light:` | テスト |
+| :test_tube: | `:test_tube:` | テスト |
 | 💤 | `:hankey:` | 非推奨追加 |
 | 🗑️ | `:wastebasket:` | 削除 |
 | 🚧 | `:construction:` | WIP |
