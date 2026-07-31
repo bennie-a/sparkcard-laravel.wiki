@@ -1,1 +1,1 @@
-aaa
+[Githubの運用ルールについて](https://github.com/bennie-a/sparkcard-laravel.wiki.git)
