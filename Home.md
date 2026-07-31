@@ -1,1 +1,1 @@
-[Githubの運用ルールについて](https://github.com/bennie-a/sparkcard-laravel.wiki.git)
+[Githubの運用ルールについて](https://github.com/bennie-a/sparkcard-laravel/wiki/Github%E3%81%AE%E9%81%8B%E7%94%A8%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
